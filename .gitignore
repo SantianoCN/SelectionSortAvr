@@ -1,0 +1,26 @@
+# === AVR Studio / Atmel Studio ===
+.vs/
+*.atsln
+*.atsuo
+*.opendb
+
+# === Сборка / Debug ===
+Debug/
+Release/
+*.log
+*.lst
+*.lss
+*.elf
+*.hex
+*.eep
+*.map
+*.sym
+*.o
+
+# === Стимуляция (оставляем тестовые файлы!) ===
+# *.stim  ← НЕ игнорируем, они нужны для проверки работы
+
+# === Системные файлы ===
+.DS_Store
+Thumbs.db
+*~
